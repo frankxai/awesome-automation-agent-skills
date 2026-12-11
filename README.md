@@ -37,13 +37,14 @@ Scan with [NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector) before a
 
 | Project | Pulse snapshot | Why it is here |
 | --- | --- | --- |
-| [n8n](https://github.com/n8n-io/n8n) | NOASSERTION/fair-code · 199,086★ | Workflow automation with AI capabilities. |
-| [Activepieces](https://github.com/activepieces/activepieces) | NOASSERTION · 23,550★ | AI/MCP workflow automation. |
-| [Prefect](https://github.com/PrefectHQ/prefect) | Apache-2.0 · 23,533★ | Resilient Python orchestration. |
-| [Kestra](https://github.com/kestra-io/kestra) | Apache-2.0 · 27,537★ | Event-driven scheduling. |
-| [MCP Servers](https://github.com/modelcontextprotocol/servers) | NOASSERTION · 89,140★ | Reference MCP server collection. |
-| [MCP Registry](https://github.com/modelcontextprotocol/registry) | NOASSERTION · 7,097★ | Community registry. |
-| [OpenMeter](https://github.com/openmeterio/openmeter) | Apache-2.0 · 2,168★ | Automation cost/capacity metering. |
+| [n8n](https://github.com/n8n-io/n8n) | NOASSERTION/fair-code · 213,819★ | Workflow automation with AI capabilities. |
+| [Activepieces](https://github.com/activepieces/activepieces) | NOASSERTION · 26,021★ | AI/MCP workflow automation. |
+| [Prefect](https://github.com/PrefectHQ/prefect) | Apache-2.0 · 24,314★ | Resilient Python orchestration. |
+| [Kestra](https://github.com/kestra-io/kestra) | Apache-2.0 · 30,504★ | Event-driven scheduling. |
+| [MCP Servers](https://github.com/modelcontextprotocol/servers) | NOASSERTION · 92,755★ | Reference MCP server collection. |
+| [MCP Registry](https://github.com/modelcontextprotocol/registry) | NOASSERTION · 7,554★ | Community registry. |
+| [OpenMeter](https://github.com/openmeterio/openmeter) | Apache-2.0 · 2,491★ | Automation cost/capacity metering. |
+| [Paperclip](https://github.com/paperclipai/paperclip) | NOASSERTION · 121,046★ | Multi-agent work coordination. **Gate:** keep external actions human-approved and credentials scoped. **Validate:** exercise roles, approvals, and audit trails in a sandbox workspace before connecting production systems. |
 
 <details>
 <summary>Editorial curation lens (optional)</summary>
@@ -84,13 +85,13 @@ Open a PR with a primary URL, one-sentence distinct value, current maintenance e
 
 ## Research method
 
-This monthly pulse queried GitHub repository metadata on **2026-08-03** for identity, approximate stars, archived state, activity, and license posture. `NOASSERTION` means GitHub did not return a standard SPDX identifier; review the repository license before adoption. Counts are dated discovery signals, not rankings. Nothing here is financial, legal, medical, or safety advice.
+This monthly pulse queried GitHub repository metadata on **2026-12-11** for identity, approximate stars, archived state, activity, and license posture. `NOASSERTION` means GitHub did not return a standard SPDX identifier; review the repository license before adoption. Counts are dated discovery signals, not rankings. Nothing here is financial, legal, medical, or safety advice.
 
 ## License
 
 [MIT](LICENSE)
 
-Maintained as independent, web-first curation by FrankX. Last research pulse: **2026-08-30**.
+Maintained as independent, web-first curation by FrankX. Last research pulse: **2026-12-11**.
 
 ## Music production reference
 
