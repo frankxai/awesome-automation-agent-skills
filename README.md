@@ -31,7 +31,7 @@ Scan with [NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector) before a
 
 ## Peer directories and standards
 
-[appcypher/awesome-mcp-servers](https://github.com/appcypher/awesome-mcp-servers) · [modelcontextprotocol/registry](https://github.com/modelcontextprotocol/registry)
+[punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) · [modelcontextprotocol/registry](https://github.com/modelcontextprotocol/registry)
 
 ## Curated catalog
 
@@ -44,6 +44,9 @@ Scan with [NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector) before a
 | [MCP Servers](https://github.com/modelcontextprotocol/servers) | NOASSERTION · 89,140★ | Reference MCP server collection. |
 | [MCP Registry](https://github.com/modelcontextprotocol/registry) | NOASSERTION · 7,097★ | Community registry. |
 | [OpenMeter](https://github.com/openmeterio/openmeter) | Apache-2.0 · 2,168★ | Automation cost/capacity metering. |
+| [Trigger.dev](https://github.com/triggerdotdev/trigger.dev) | Apache-2.0 · checked 2026-12-29 | Durable TypeScript jobs with retries, queues and human approval pauses. The cloud version is paid. |
+| [loop-engineering](https://github.com/cobusgreyling/loop-engineering) | MIT · checked 2026-12-29 | Starter loops for scheduled repo triage that report before they act. The installer runs an npm package. |
+| [Open Code Review](https://github.com/alibaba/open-code-review) | Apache-2.0 · checked 2026-12-29 | Fixed checks combined with LLM review of a pull request. Sends the code to the LLM provider you configure. |
 
 <details>
 <summary>Editorial curation lens (optional)</summary>
