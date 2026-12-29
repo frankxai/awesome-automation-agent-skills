@@ -1,5 +1,9 @@
 # Awesome Automation Agent Skills
 
+<p align="center">
+  <img src="assets/readme/hero.webp" width="100%" alt="Mini Frank and three companions fit the gears of a small mechanical music box">
+</p>
+
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Stars](https://img.shields.io/github/stars/frankxai/awesome-automation-agent-skills?style=flat)](https://github.com/frankxai/awesome-automation-agent-skills) [![Last commit](https://img.shields.io/github/last-commit/frankxai/awesome-automation-agent-skills?style=flat)](https://github.com/frankxai/awesome-automation-agent-skills/commits/main)
 
 > Web-first automation, orchestration, MCP, and workflow resources with explicit permission, observability, and validation boundaries.
@@ -91,6 +95,8 @@ This monthly pulse queried GitHub repository metadata on **2026-08-03** for iden
 [MIT](LICENSE)
 
 Maintained as independent, web-first curation by FrankX. Last research pulse: **2026-08-30**.
+
+The character artwork in this README is not covered by the repository license. See the [artwork notice](assets/readme/NOTICE.md).
 
 ## Music production reference
 
